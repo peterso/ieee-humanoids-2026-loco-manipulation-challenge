@@ -8,6 +8,11 @@
 
 **[IMPORTANT]** To guarantee eligibility for Travel Grants, your team must register for the competition by submitting a brief team description paper by **the end of October (11:59pm, October 31st, Anywhere on Earth).**
 
+**[INFORMATION]** 
+The schedule for the competition at the conference is here [Loco-Manipulation Challenge Schedule](<LocoManipulation Challenge Schedule.pdf>).
+The rules for the competition are here [Rules](Humanoid-Conference-Competition-Rules.pdf).
+The score sheets for the competition are here [Loco-Manipulation Challenge Scoring](<LocoManipulation Challenge Scoring.pdf>).
+
 ## Objective
 
 The Loco-Manipulation Challenge will consist of a single testing apparatus that contains a number of locomotion/mobility tasks and manipulation tasks. The arena includes a variety of reproducible terrains, obstacles, and manipulation tasks with varying difficulty to challenge all levels of robot performance. The goal of the competition is to evaluate baseline humanoid robot mobility, manipulation/dexterity, and reasoning capabilities. Competition participants will be able to compare performance with the best humanoid robots in the world, which will be evaluated on similar tests before and after the competition. Results from the competition will also help inform where the research field is relative to the commercial sector.
